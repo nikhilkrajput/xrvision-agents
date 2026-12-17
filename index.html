@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>XR Vision Agents</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23121211'/%3E%3Crect x='6' y='6' width='12' height='12' fill='%23ffe600'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-rounds="1000000">
+<header class="field">
+  <div class="wrap">
+    <div class="bar"><span class="brand"><span class="logo" aria-hidden="true"></span>XR Vision Agents</span><nav id="nav" aria-label="Pages" hidden></nav><button id="lock" class="link" type="button" hidden>Lock</button></div>
+    <div class="say"><h1 id="head">Internal page</h1><p id="sub">For staff of XR Vision only. Enter the password to open it.</p></div>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <form id="gate" class="card gate">
+    <input type="text" name="username" value="XR Vision Agents" autocomplete="username" hidden>
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="btn go" id="open">Open</button>
+    <p id="msg" role="status"></p>
+  </form>
+</main>
+<noscript><p class="wrap">This page needs JavaScript, because it is unlocked inside your browser.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
